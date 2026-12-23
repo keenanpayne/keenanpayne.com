@@ -55,7 +55,7 @@
     "markdown-it": "^14.3.2",
     "markdown-it-anchor": "^9.2.1",
     "markdown-it-footnote": "^4.0.0",
-    "node-html-parser": "^9.0.4",
+    "node-html-parser": "^9.0.22",
     "prismjs": "^1.30.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
